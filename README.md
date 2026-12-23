@@ -14,6 +14,7 @@ I've also been a research consultant at WorldQuant BRAIN since June 2026, and ra
 
 - [FastAutoML-Engine](https://github.com/agamya101/FastAutoML-Engine) - feature selection that scores every feature set on a small sample and only keeps testing the best quarter
 - [simple-shell](https://github.com/agamya101/simple-shell) - Unix shell in C++ with pipes, redirection and job control, which also runs in the browser
+- [krishimitra-crop-advisory](https://github.com/agamya101/krishimitra-crop-advisory) - crop stress monitoring from satellite data, with advisories sent to farmers by SMS, in FastAPI and React (team of five)
 - [delivery-route-planner](https://github.com/agamya101/delivery-route-planner) - delivery routes across 40 Indian cities using Dijkstra, 2-Opt and Held-Karp (team project)
 - [clubhub](https://github.com/agamya101/clubhub) - college club portal in Flask and MySQL, with separate panels for students, club heads, faculty and admins
 

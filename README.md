@@ -1,22 +1,20 @@
-# Hi, I'm Agamya Jain
+# Agamya Jain
 
-I'm a second-year Computer Science student at NSUT, Delhi (class of 2029). I work on machine learning and AI security, and I build systems projects in C++ and Python. I'm looking for software engineering and ML internships.
+Second-year CSE student at NSUT, Delhi (2029 batch). I work on machine learning and AI security, and I build systems projects in C++ and Python. I'm looking for software engineering and ML internships.
 
-### Research and experience
+## Research
 
-- **CLASP: CLIP-Aligned Semantic Poisoning for Class-Dispersive Misclassification.** First author. Accepted at the WiCV workshop at ECCV 2026 (proceedings to appear) and as a poster at the WiML workshop at NeurIPS 2026.
-- **Research Intern, Delhi Technological University** (Jun to Aug 2026). Led CLASP, a study of backdoor attacks on image classifiers.
-- **Research Consultant, WorldQuant BRAIN** (since Jun 2026). Ranked 12th globally in the Systematic Predictions Challenge, October 2026.
+My paper CLASP (CLIP-Aligned Semantic Poisoning for Class-Dispersive Misclassification) is about backdoor attacks on image classifiers. I'm the first author. It was accepted at the WiCV workshop at ECCV 2026, and as a poster at the WiML workshop at NeurIPS 2026. I worked on it during my research internship at Delhi Technological University, from June to August 2026.
 
-### Projects
+I've also been a research consultant at WorldQuant BRAIN since June 2026, and ranked 12th globally in the October 2026 Systematic Predictions Challenge.
 
-- **[FastAutoML-Engine](https://github.com/agamya101/FastAutoML-Engine):** picks the best features for a model by testing many combinations on a little data and dropping the weakest 75% each round.
-- **[simple-shell](https://github.com/agamya101/simple-shell):** a Unix shell in C++ with pipes, redirection and full job control, plus a browser terminal.
-- **[delivery-optimise](https://github.com/agamya101/delivery-optimise):** route planning across 40 Indian cities with Dijkstra, 2-Opt and Held-Karp in C++. Team project.
-- **[clubhub](https://github.com/agamya101/clubhub):** a student club portal in Flask on a 16-table MySQL schema with role-based access.
+## Projects
 
-### Tools
+- [FastAutoML-Engine](https://github.com/agamya101/FastAutoML-Engine) - feature selection that scores every feature set on a small sample and only keeps testing the best quarter
+- [simple-shell](https://github.com/agamya101/simple-shell) - Unix shell in C++ with pipes, redirection and job control, which also runs in the browser
+- [delivery-optimise](https://github.com/agamya101/delivery-optimise) - delivery routes across 40 Indian cities using Dijkstra, 2-Opt and Held-Karp (team project)
+- [clubhub](https://github.com/agamya101/clubhub) - college club portal in Flask and MySQL, with separate panels for students, club heads, faculty and admins
 
-Python, C++, SQL, Bash · PyTorch, scikit-learn, NumPy, pandas · FastAPI, Flask, React · Git, Linux
+I mostly use Python, C++ and SQL, with PyTorch, scikit-learn, pandas, FastAPI, Flask and React.
 
-[LinkedIn](https://www.linkedin.com/in/agamya-jain101) · [Google Scholar](https://scholar.google.com/citations?user=a8LycBgAAAAJ)
+[LinkedIn](https://www.linkedin.com/in/agamya-jain101) | [Google Scholar](https://scholar.google.com/citations?user=a8LycBgAAAAJ)
